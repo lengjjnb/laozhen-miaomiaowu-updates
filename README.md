@@ -7,6 +7,7 @@
 
 - **AI 控制台使用教程（Markdown）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.md
 - **同内容 Word 版**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.docx
+- **同内容 PDF 版**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.pdf
 
 内容：怎么呼出控制台、全部动作的示例说法、深坑与上限、**DeepSeek 云端兜底怎么开**、**让 DeepSeek 帮你出主意的可复制提示词**、常见问题、一页速查卡。
 
