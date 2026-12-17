@@ -16,7 +16,7 @@ function Find-LocalManifest {
     }
     $candidates = @()
     $cwd = (Get-Location).Path
-    if ($StartDir) { $candidates += (Join-Path $StartDir 'manifest.json') }
+    if ($StartDir) { $candidates += (Join-Path $StartDir 'manifest.json'); $candidates += (Join-Path $StartDir 'releases\0.10.0\manifest.json') }
     $candidates += (Join-Path $cwd 'manifest.json')
     $parent = Split-Path -Parent $cwd
     if ($parent) { $candidates += (Join-Path $parent 'manifest.json') }
@@ -68,12 +68,34 @@ try { $hasUpdate = ([version]$latest.version).CompareTo([version]$local) -gt 0 }
     exit 2
 }
 
+$bundleRev = $null
+foreach ($bp in @((Join-Path $start 'bundle-info.json'), (Join-Path (Get-Location).Path 'bundle-info.json'))) {
+    if (Test-Path -LiteralPath $bp) {
+        try { $bundleRev = (Get-Content -LiteralPath $bp -Raw | ConvertFrom-Json).bundleRev; break } catch { }
+    }
+}
+$latestRev = $null
+if ($latest.PSObject.Properties['oneClickRev']) { $latestRev = [int]$latest.oneClickRev }
+$bundleUpdate = ($null -ne $bundleRev -and $null -ne $latestRev -and $latestRev -gt [int]$bundleRev)
+
 if ($Json) {
     @{
         ok = $true; localVersion = $local; latestVersion = $latest.version; hasUpdate = $hasUpdate
         tag = $latest.tag; notes = $latest.notes; downloadUrl = $latest.downloadUrl
         assetName = $latest.assetName; sha256 = $latest.sha256; publishedAt = $latest.publishedAt
+        oneClickUrl = $latest.oneClickUrl; oneClickSha256 = $latest.oneClickSha256
+        oneClickRev = $latestRev; bundleRev = $bundleRev; bundleUpdate = $bundleUpdate
     } | ConvertTo-Json -Depth 4
+    exit 0
+}
+
+if ($bundleUpdate) {
+    Write-Host "=============================================="
+    Write-Host "  一键包有新版：bundle rev $bundleRev → $latestRev"
+    Write-Host "=============================================="
+    if ($latest.oneClickUrl) { Write-Host "下载：$($latest.oneClickUrl)" }
+    if ($latest.oneClickSha256) { Write-Host "SHA-256：$($latest.oneClickSha256)" }
+    Write-Host "更新方法：退出游戏/启动器 → 把新的一键包 zip 解压覆盖到原目录（Data 存档不会被覆盖）。"
     exit 0
 }
 
@@ -83,6 +105,7 @@ if (-not $hasUpdate) {
     } else {
         Write-Host "已是最新：$local"
     }
+    if ($latest.oneClickUrl) { Write-Host "一键包（含 CyreneLauncher + 120帧）下载：$($latest.oneClickUrl)" }
     exit 0
 }
 
@@ -93,6 +116,7 @@ if ($latest.notes) { Write-Host "更新说明："; Write-Host $latest.notes }
 if ($latest.downloadUrl) { Write-Host "下载页面：$($latest.downloadUrl)" }
 if ($latest.assetName) { Write-Host "文件名：$($latest.assetName)" }
 if ($latest.sha256) { Write-Host "SHA-256：$($latest.sha256)" }
+if ($latest.oneClickUrl) { Write-Host "一键包下载：$($latest.oneClickUrl)" }
 Write-Host ""
 Write-Host "下载后请解压到新目录（保留旧版可回退），并核对 sha256。"
 Write-Host "（本脚本只检查版本，不会下载或执行任何东西。）"

@@ -11,5 +11,8 @@
   "sourceUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-0.10.0-source.zip",
   "checkUpdateUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-CheckUpdate.zip",
   "oneClickUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-0.10.0-oneclick-win-x64.zip",
-  "oneClickSha256": "A40F2BA4F847DF97560BC9D8851D0B0AAAF0773F95749ADC7BE4CC8839C1E10A"
+  "oneClickSha256": "CFED47F5093E0C13F29AA22F4E062DE92298677B997F35A5871B9AB45BB39424",
+  "oneClickRev": 2,
+  "oneClickUpdatedAt": "2026-12-17T14:45:57Z",
+  "oneClickNote": "rev 2：内置 CyreneLauncher(自定义网址) + 120帧解锁；不再内置 Data（更新覆盖不丢存档）"
 }
