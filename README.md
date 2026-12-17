@@ -13,7 +13,7 @@
 
 ## ⭐ 一键包（推荐，最省事）
 
-> **rev 2（2026-12-17 晚更新）**：已内置 **CyreneLauncher**（游戏入口，自定义网址 127.0.0.1:21011）与 **120 帧解锁**；新包**不含 Data**（更新解压覆盖不会丢存档）。旧包同学请重新下载本页 oneclick zip 覆盖解压。
+> **rev 3（2026-12-18 更新）**：在 rev 2（内置 CyreneLauncher + 120 帧 + 不含 Data）基础上，`开始游戏.cmd` 会**自动补 `Config\Security` 的 RSA 登录密钥**（新建/重建 Data 不再 `Invalid login data`），并内置修好 TLS 的 `检查更新.cmd`；说明补了 4.7.55 / DesignData 注意事项。旧包同学请重新下载本页 oneclick zip 覆盖解压。
 
 
 **下载 `StarNest-0.10.0-oneclick-win-x64.zip`（118.2MB）→ 解压到任意目录 → 双击 `开始游戏.cmd` → 第一次在弹窗里选一次你开星铁用的 exe → 玩。**

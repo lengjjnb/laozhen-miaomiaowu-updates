@@ -11,9 +11,9 @@
   "sourceUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-0.10.0-source.zip",
   "checkUpdateUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-CheckUpdate.zip",
   "oneClickUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-0.10.0-oneclick-win-x64.zip",
-  "oneClickSha256": "CFED47F5093E0C13F29AA22F4E062DE92298677B997F35A5871B9AB45BB39424",
-  "oneClickRev": 2,
-  "oneClickUpdatedAt": "2026-12-17T14:45:57Z",
-  "oneClickNote": "rev 2：内置 CyreneLauncher(自定义网址) + 120帧解锁；不再内置 Data（更新覆盖不丢存档）",
-  "oneClickSizeBytes": 131218267
+  "oneClickSha256": "C6748970C4EA317000BA672B644FC7F5C890CE987D0DA199406227796766BF6C",
+  "oneClickRev": 3,
+  "oneClickUpdatedAt": "2026-12-17T17:29:56Z",
+  "oneClickNote": "rev 3：start.ps1 自动补 Config\\Security RSA 登录密钥（重建 Data 不再 -202）；内置修好 TLS 的 CheckUpdate；说明补 4.7.55/DesignData 注意",
+  "oneClickSizeBytes": 131221816
 }
