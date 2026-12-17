@@ -1,24 +1,35 @@
-# 牢真的妙妙屋 · 更新源（StarNest updates feed）
+# 牢真的妙妙屋 · 下载 / 更新页（StarNest）
 
-> 公开小仓库：**只有** `latest.json`（版本/说明/下载页/sha256）+ 检查更新脚本 + 本说明。  
-> 源码与可玩包在私有仓库 `lengjjnb/laozhen-miaomiaowu`（需 collaborator 权限）。
+> **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
+> 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## 给同学
+## 下载最新版 v0.10.0
 
-- 懒人法：关注 `https://github.com/lengjjnb/laozhen-miaomiaowu` → **Watch → Custom → Releases only**，发新版会通知你。
-- 或**双击检查**：
-  1. 下载本仓库的 `StarNest-CheckUpdate.cmd` 和 `StarNest-CheckUpdate.ps1`（两个放一起）。
-  2. 把它们放进你解压的星巢目录（与 `manifest.json` 同级，例如 `StarNest-0.10.0\`）。
-  3. 双击 `StarNest-CheckUpdate.cmd`：
-     - `已是最新：0.10.0` → 不用动；
-     - `发现新版本：0.10.1` → 看说明、打开下载页面、核对 `SHA-256`，解压到**新目录**（旧目录保留可回退）。
-- 也可命令行：`powershell -NoProfile -ExecutionPolicy Bypass -File .\StarNest-CheckUpdate.ps1`（`-Json` 输出机器可读；`-ManifestPath <路径>` 指定本地 manifest）。
-- 脚本只读取本仓库的 `latest.json`，**不会上传任何东西、不会自动下载或执行**。
+👉 https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.0
+
+| 附件 | 用途 |
+| --- | --- |
+| `StarNest-0.10.0-win-x64.zip` | 可玩包（16.4MB）→ 解压到新目录（如 `D:\StarNest-0.10.0\`） |
+| `StarNest-0.10.0-source.zip` | 对应源码（AGPL-3.0；含 LICENSE / MODIFICATIONS / docs/ONBOARDING.md） |
+| `StarNest-CheckUpdate.zip` | 检查更新小工具：解压后把它放到可玩包目录（与 `manifest.json` 同级）双击 `StarNest-CheckUpdate.cmd` |
+
+## 第一次玩（简版）
+
+1. 下载 `StarNest-0.10.0-win-x64.zip` 解压到新目录；需要 Windows x64 + [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) + 自己的星铁客户端。
+2. 自备兼容的 `Resource.bin`（本仓库/Release 不含游戏资源；找发给你的人要配套一份）。
+3. 解压 `StarNest-0.10.0-source.zip`，看 `docs/ONBOARDING.md`：在可玩包目录运行 `StarNest.Tools.exe init D:\StarNestData <Resource.bin>` → `config-launcher ...` → `launcher\StarNest.Launcher.exe`。
+
+## 检查更新
+
+- 把 `StarNest-CheckUpdate.zip` 解压到可玩包目录（与 `manifest.json` 同级），双击 `StarNest-CheckUpdate.cmd`：读取本仓 `latest.json` → `已是最新：0.10.0` 或 `发现新版本：0.10.1`（说明、下载页、sha256）。
+- 也可命令行：`powershell -NoProfile -ExecutionPolicy Bypass -File .\StarNest-CheckUpdate.ps1`（`-Json` 机器可读）。
+- 有 GitHub 账号的同学也可以在私有主仓点 **Watch → Custom → Releases only**；没账号就靠 Check-Update 脚本。
+- 脚本只读本仓 `latest.json`，不上传、不自动下载执行。
 
 ## `latest.json`
 
-见文件本身：`version`、`tag`、`publishedAt`、`notes`、`downloadUrl`、`assetName`、`assetUrl`、`sha256`、`sizeBytes`。  
-由主仓库的 `scripts/Publish-Release.ps1` 生成；发新版时更新此文件即可。
+`version / tag / publishedAt / notes / downloadUrl / assetName / assetUrl / sha256 / sizeBytes / sourceUrl / checkUpdateUrl`。  
+由主仓 `scripts/Publish-Release.ps1` 生成；发新版时：在本仓发 Release（上传 win-x64.zip、source.zip、CheckUpdate.zip）→ 更新本文件 downloadUrl/assetUrl 到本仓 Release → push。
 
 ## 隐私
 
