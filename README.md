@@ -3,6 +3,13 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
+## 📖 使用教程（先看这个）
+
+- **AI 控制台使用教程（Markdown）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.md
+- **同内容 Word 版**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.docx
+
+内容：怎么呼出控制台、全部动作的示例说法、深坑与上限、**DeepSeek 云端兜底怎么开**、**让 DeepSeek 帮你出主意的可复制提示词**、常见问题、一页速查卡。
+
 ## ⭐ 一键包（推荐，最省事）
 
 **下载 `StarNest-0.10.0-oneclick-win-x64.zip`（118.2MB）→ 解压到任意目录 → 双击 `开始游戏.cmd` → 第一次在弹窗里选一次你开星铁用的 exe → 玩。**
