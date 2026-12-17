@@ -9,5 +9,7 @@
   "sha256": "23FDCE30683830B3781E35EB23FE6E7FB9DFC4203AF2CA1EC8A1E04D2CAE47B6",
   "sizeBytes": 17245869,
   "sourceUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-0.10.0-source.zip",
-  "checkUpdateUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-CheckUpdate.zip"
+  "checkUpdateUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-CheckUpdate.zip",
+  "oneClickUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.0/StarNest-0.10.0-oneclick-win-x64.zip",
+  "oneClickSha256": "A40F2BA4F847DF97560BC9D8851D0B0AAAF0773F95749ADC7BE4CC8839C1E10A"
 }

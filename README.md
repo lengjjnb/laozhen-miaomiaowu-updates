@@ -3,6 +3,14 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
+## ⭐ 一键包（推荐，最省事）
+
+**下载 `StarNest-0.10.0-oneclick-win-x64.zip`（118.2MB）→ 解压到任意目录 → 双击 `开始游戏.cmd` → 第一次在弹窗里选一次你开星铁用的 exe → 玩。**
+
+内置便携 .NET 运行库 + Resource.bin + 一键脚本：不用装 .NET、不用自己 init。之后每次双击 `开始游戏.cmd`；双击 `检查更新.cmd` 查更新。  
+（需要你自己的星铁客户端；本包不含游戏本体。详见包内 `说明.txt`。）
+
+## 其他附件（自己动手 / 看源码）
 ## 下载最新版 v0.10.0
 
 👉 https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.0
