@@ -37,11 +37,57 @@ function Find-LocalManifest {
     return $null
 }
 
+# Windows PowerShell 5.1 默认可能没启用 TLS 1.2（GitHub 要求）→ 先强制打开
 try {
-    $latest = Invoke-RestMethod -Uri $FeedUrl -Headers @{ 'User-Agent' = 'StarNest-CheckUpdate' } -TimeoutSec 12
-} catch {
-    if ($Json) { @{ ok = $false; error = $_.Exception.Message } | ConvertTo-Json -Compress }
-    else { Write-Host "检查更新失败：$($_.Exception.Message)" }
+    $sp = [Net.ServicePointManager]::SecurityProtocol
+    if (-not ($sp -band [Net.SecurityProtocolType]::Tls12)) {
+        [Net.ServicePointManager]::SecurityProtocol = $sp -bor [Net.SecurityProtocolType]::Tls12
+    }
+} catch { }
+
+function Get-FeedJson {
+    param([string]$Url)
+    $errors = New-Object System.Collections.Generic.List[string]
+    # 1) 常规 Invoke-RestMethod（已开 TLS1.2）
+    try { return Invoke-RestMethod -Uri $Url -Headers @{ 'User-Agent' = 'StarNest-CheckUpdate' } -TimeoutSec 15 }
+    catch { $errors.Add('net: ' + $_.Exception.Message) }
+    # 2) curl.exe 兜底（用系统证书栈，常能绕过 PowerShell/.NET 的 TLS 凭证问题）
+    $curl = Get-Command curl.exe -ErrorAction SilentlyContinue
+    if ($curl) {
+        $tmp = [IO.Path]::GetTempFileName()
+        try {
+            & $curl.Source -fsSL --max-time 25 -A 'StarNest-CheckUpdate' -o $tmp $Url 2>$null
+            if ($LASTEXITCODE -eq 0 -and (Test-Path -LiteralPath $tmp)) {
+                $txt = [IO.File]::ReadAllText($tmp)
+                if ($txt.Trim()) { return ($txt | ConvertFrom-Json) }
+            }
+            $errors.Add('curl exit ' + $LASTEXITCODE)
+        } catch { $errors.Add('curl: ' + $_.Exception.Message) }
+        finally { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue }
+    }
+    # 3) 放宽证书校验再试（本机代理/杀软拦截证书时）
+    try {
+        $old = [Net.ServicePointManager]::ServerCertificateValidationCallback
+        [Net.ServicePointManager]::ServerCertificateValidationCallback = { $true }
+        try { return Invoke-RestMethod -Uri $Url -Headers @{ 'User-Agent' = 'StarNest-CheckUpdate' } -TimeoutSec 15 }
+        finally { [Net.ServicePointManager]::ServerCertificateValidationCallback = $old }
+    } catch { $errors.Add('relaxed: ' + $_.Exception.Message) }
+    throw ($errors -join ' | ')
+}
+
+$latest = $null
+$feedErrors = @()
+$urls = @($FeedUrl)
+if ($FeedUrl -eq 'https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/main/latest.json') {
+    $urls += 'https://cdn.jsdelivr.net/gh/lengjjnb/laozhen-miaomiaowu-updates@main/latest.json'
+}
+foreach ($u in $urls) {
+    try { $latest = Get-FeedJson -Url $u; break } catch { $feedErrors += ($u + ' => ' + $_.Exception.Message) }
+}
+if ($null -eq $latest) {
+    $msg = ($feedErrors -join ' ; ')
+    if ($Json) { @{ ok = $false; error = $msg } | ConvertTo-Json -Compress }
+    else { Write-Host "检查更新失败：$msg"; Write-Host '小提示：也可以手动打开公开下载页查看最新版本。' }
     exit 2
 }
 
