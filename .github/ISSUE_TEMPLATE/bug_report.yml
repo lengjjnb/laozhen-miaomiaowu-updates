@@ -1,0 +1,37 @@
+name: Bug 反馈
+description: 猫猫快手 / 星巢 程序问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请先看《如何用DeepSeek提交bug.docx》。不要在 Issue 里写密码、令牌、验证码、账号，也不要贴含个人信息的整屏截图。
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么
+      description: 现象、报错原文、是否重复出现
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从打开程序到出问题的步骤；只出现一次也可以说明
+      placeholder: |
+        1. 打开猫猫快手
+        2. ...
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: 猫猫快手版本
+      description: 窗口标题或「反馈 bug」窗口自动读取
+      placeholder: "0.5.0"
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境信息
+      description: Windows 版本、.NET 版本（可用「反馈 bug」窗口自动生成）
