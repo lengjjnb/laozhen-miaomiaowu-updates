@@ -1,4 +1,4 @@
-﻿[CmdletBinding()]
+[CmdletBinding()]
 param(
     [string]$FeedUrl = 'https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/main/latest.json',
     [string]$ManifestPath = '',
@@ -16,7 +16,7 @@ function Find-LocalManifest {
     }
     $candidates = @()
     $cwd = (Get-Location).Path
-    if ($StartDir) { $candidates += (Join-Path $StartDir 'manifest.json'); $candidates += (Join-Path $StartDir 'releases\0.10.0\manifest.json') }
+    if ($StartDir) { $candidates += (Join-Path $StartDir 'manifest.json'); $candidates += (Join-Path $StartDir 'releases\0.10.1\manifest.json') }
     $candidates += (Join-Path $cwd 'manifest.json')
     $parent = Split-Path -Parent $cwd
     if ($parent) { $candidates += (Join-Path $parent 'manifest.json') }
@@ -65,13 +65,7 @@ function Get-FeedJson {
         } catch { $errors.Add('curl: ' + $_.Exception.Message) }
         finally { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue }
     }
-    # 3) 放宽证书校验再试（本机代理/杀软拦截证书时）
-    try {
-        $old = [Net.ServicePointManager]::ServerCertificateValidationCallback
-        [Net.ServicePointManager]::ServerCertificateValidationCallback = { $true }
-        try { return Invoke-RestMethod -Uri $Url -Headers @{ 'User-Agent' = 'StarNest-CheckUpdate' } -TimeoutSec 15 }
-        finally { [Net.ServicePointManager]::ServerCertificateValidationCallback = $old }
-    } catch { $errors.Add('relaxed: ' + $_.Exception.Message) }
+    # 证书校验失败时如实失败：不允许放宽/绕过证书验证。
     throw ($errors -join ' | ')
 }
 
