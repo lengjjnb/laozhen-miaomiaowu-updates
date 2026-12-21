@@ -7,8 +7,8 @@
 
 > 反重力猫猫用的本机「看画面 → 按 F8 授权 → 点击」小工具，和星巢私服本体独立。
 
-- **下载（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/maomao-v0.5.0 → `猫猫快手-0.5.0-win-x64.zip`（约 7.9MB）
-- **使用说明**：[使用说明.md](使用说明.md)（同 Release 附件也带 `使用说明.md` 和 `如何用DeepSeek提交bug.docx`）
+- **下载（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/maomao-v0.5.0 → `maomao-0.5.0-win-x64.zip`（约 7.9MB）
+- **使用说明**：[使用说明.md](使用说明.md)（同 Release 附件：`maomao-0.5.0-guide.md`、`how-to-submit-bug-with-deepseek.docx`）
 - **新增「反馈 bug」**（0.5.0）：程序右上角「反馈 bug」→ 填写 →「复制给 DeepSeek 的提示词」→ 整理后贴 GitHub Issue，或把复制的内容发给 qiming。步骤见 [如何用DeepSeek提交bug.docx](如何用DeepSeek提交bug.docx)（[Markdown](如何用DeepSeek提交bug.md)）
 - **问题反馈**：有 GitHub 账号可直接在 [Issues](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/issues) 提交；没有账号按教程把内容发给 qiming。
 - 需要 Windows x64 + .NET 10 桌面运行时；普通权限运行即可。语音对话走 Gemini Live（需自备 API Key）。
