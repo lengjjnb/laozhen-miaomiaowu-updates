@@ -3,7 +3,17 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## ⭐ 星巢 StarNest 0.10.1（M7.5）· 最新
+## ⭐ 星巢 StarNest 0.10.2（GF47 六项修复）· 最新
+
+👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.2
+
+- **一键包（推荐，125.4 MiB）**：`StarNest-0.10.2-oneclick-win-x64.zip`（rev 6）→ 解压到任意目录 → 双击 `开始游戏.cmd`
+- **可玩包**：`StarNest-0.10.2-win-x64.zip`（16.5 MB）→ 解压到新目录　·　**对应源码**：`StarNest-0.10.2-source.zip`　·　**检查更新**：`StarNest-CheckUpdate.zip`
+- **本版内容**：货币战争 4.7.55 S2 六项实测问题收尾 —— **GF-01** 开拓者（身份/性别/试用/重复槽位）、**GF-02** 主角光环（新局 1-9 首次、2-1 二次、刷新不限次＝免费剩余+金币/2、选后角色同步、刷新视界强度）、**GF-03** 前台熄火（3001/3002 进最终 BuffList）、**GF-04** 爆晶矿（进战预置掉落＋按有效击杀发放＋去重幂等）、**GF-05** 生命之环（实例归属保留；服务端不加属性）、**GF-06** 千冶·刃 150702（技能/发包/系数）。详见 Release 说明。
+- ⚠️ 六项均过离线回归与回包级校验（803/803），**尚未在 4.7.55 实机逐项复验**；实际数值/画面请实测反馈。
+- 旧版 **0.10.1**（含 rev5 启动修复、DesignData 4.7.55 修复包）仍可回退：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.1
+
+## 星巢 StarNest 0.10.1（M7.5）· 历史
 
 ### 12 月 22 日更新 · 0.10.1 一键包 rev5
 
