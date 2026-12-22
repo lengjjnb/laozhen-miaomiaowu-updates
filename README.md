@@ -3,7 +3,16 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## ⭐ 星巢 StarNest 0.10.3（GF47 热修：进战黑屏）· 最新
+## ⭐ 星巢 StarNest 0.10.4（工坊：光锥名字 + 图标）· 最新
+
+👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.4
+
+- **0.10.4 工坊修复**：光锥名字字典 95 → **174 条**（之前 79 个显示成「光锥 24006」这种编号；另修正 20013、23050…23052 等 8 条错位/占位）；新增 `GET /sr-tools/lightcone-icon/{id}`，选择光锥列表（44px）与光锥卡（72px）都显示图标。
+- **光锥图标需放数据根**：`srtools-assets/lightcones/<id>.png`（172 张已放好；23066/23067 暂无图，只显示名字）。不入发布包。
+- **一键包（推荐，rev8，125.4 MiB）**：`StarNest-0.10.4-oneclick-win-x64.zip`　·　**可玩包**：`StarNest-0.10.4-win-x64.zip`　·　**源码**：`StarNest-0.10.4-source.zip`　·　**检查更新**：`StarNest-CheckUpdate.zip`
+- 0.10.3 的 4xxx 词缀过滤（进战黑屏）、0.10.2 的 GF47 六项修复照旧。
+
+## 星巢 StarNest 0.10.3（GF47 热修：进战黑屏）· 历史
 
 👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.3
 
