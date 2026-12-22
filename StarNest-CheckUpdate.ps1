@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [string]$FeedUrl = 'https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/main/latest.json',
     [string]$ManifestPath = '',
@@ -90,7 +90,7 @@ if (-not $start) { $start = (Get-Location).Path }
 $manifestFile = Find-LocalManifest -StartDir $start -Explicit $ManifestPath
 $local = $null
 if ($manifestFile) {
-    try { $local = (Get-Content -LiteralPath $manifestFile -Raw | ConvertFrom-Json).releaseVersion } catch { }
+    try { $local = (Get-Content -LiteralPath $manifestFile -Raw -Encoding UTF8 | ConvertFrom-Json).releaseVersion } catch { }
 }
 if (-not $local) {
     if ($Json) { @{ ok = $false; error = 'no local manifest.json'; latest = $latest.version } | ConvertTo-Json -Compress }
@@ -111,7 +111,7 @@ try { $hasUpdate = ([version]$latest.version).CompareTo([version]$local) -gt 0 }
 $bundleRev = $null
 foreach ($bp in @((Join-Path $start 'bundle-info.json'), (Join-Path (Get-Location).Path 'bundle-info.json'))) {
     if (Test-Path -LiteralPath $bp) {
-        try { $bundleRev = (Get-Content -LiteralPath $bp -Raw | ConvertFrom-Json).bundleRev; break } catch { }
+        try { $bundleRev = (Get-Content -LiteralPath $bp -Raw -Encoding UTF8 | ConvertFrom-Json).bundleRev; break } catch { }
     }
 }
 $latestRev = $null

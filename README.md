@@ -5,11 +5,19 @@
 
 ## ⭐ 星巢 StarNest 0.10.1（M7.5）· 最新
 
+### 12 月 22 日更新 · 0.10.1 一键包 rev5
+
+- **已下载 12 月 21 日的 0.10.1 一键包，双击没反应或闪退**，请下载 [启动修复补丁（约 11 KB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.1/StarNest-0.10.1-rev5-fix.zip)。先正常停服并退出启动器，把补丁里的 7 个文件解压覆盖到原来有 `开始游戏.cmd` 和 `Resource.bin` 的那一层，再双击 `开始游戏.cmd`。不要在压缩包或单独的补丁目录里运行。
+- **首次安装或从 0.10.0 升级**，请用 [rev5 完整一键包（125.4 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.1/StarNest-0.10.1-oneclick-rev5-win-x64.zip)。升级请先正常停服，备份并保留 `Data`，再覆盖到原目录。仅当缓存匹配已知 0.10.0 版本时，才会备份旧缓存并替换。未知缓存不会覆盖。
+- **请勿删除 Data**。若仍报错，请反馈窗口中第一条错误，并遮住账号和个人路径。旧附件保留用于比对，请选文件名带 `rev5` 的版本。
+
+本次修复 Windows PowerShell 5.1 解析启动和检查更新脚本失败、覆盖升级沿用旧资源缓存的问题。启动器及服务端二进制未变。已用隔离练习档测试首次初始化和覆盖升级，未实测游戏登录。
+
 👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.1
 
 - **本版重点**：词缀按 4.7.51 配置表权威生效（`RuleParamList` + `GridFightAffixEffects`）；梦境交织「连接」修复（字段 10 / `SetMemberLinkByRoleIds` + `RoleIdList`）；靴履收藏家 110202、佩佩人口、聚光灯、执行闸；**星巢工坊**换原版属性/命途图标、修好词条属性名、遗器可自填数值；M7.5 D1–D4。
-- **一键包（推荐）**：`StarNest-0.10.1-oneclick-win-x64.zip`（125.4MB）→ 解压到任意目录 → 双击 `开始游戏.cmd`。
-- 旧版 `0.10.0` 仍在 → https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.0 （可回退）
+- **一键包（推荐）**：`StarNest-0.10.1-oneclick-rev5-win-x64.zip`（125.4 MiB）→ 解压到任意目录 → 双击 `开始游戏.cmd`。
+- 旧版 `0.10.0` 仍在 → https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.0 （回退前请先备份 Data，并恢复旧版的资源缓存）
 
 ## 🐱 猫猫快手 0.5.0（StarNest.Live）
 
@@ -31,9 +39,9 @@
 
 ## ⭐ 一键包（推荐，最省事）
 
-> **rev 4 · 0.10.1（2026-12-21）**：基于 0.10.1（词缀按 4.7.51 `RuleParamList` 生效 + 梦境交织连接修复 + 靴履收藏家/佩佩/聚光灯 + 星巢工坊修复）+ 原有 rev 3 的 RSA 登录密钥自动补、TLS 修复版 CheckUpdate、120 帧、CyreneLauncher。旧包同学请重新下载 oneclick zip 覆盖解压。
+> 请选择 rev5。已安装 0.10.1 一键包的用户只需覆盖上方修复补丁。
 
-**下载 `StarNest-0.10.1-oneclick-win-x64.zip`（125.4MB）→ 解压到任意目录 → 双击 `开始游戏.cmd` → 第一次在弹窗里选一次你开星铁用的 exe → 玩。**
+**下载 `StarNest-0.10.1-oneclick-rev5-win-x64.zip`（125.4 MiB）→ 解压到任意目录 → 双击 `开始游戏.cmd` → 第一次在弹窗里选一次你开星铁用的 exe → 玩。**
 
 内置便携 .NET 运行库 + Resource.bin + **CyreneLauncher（游戏入口）** + **120 帧解锁** + 一键脚本：不用装 .NET、不用自己 init、不用另外下启动器。首次按提示在 CyreneLauncher 里选「自定义网址 → http://127.0.0.1:21011」；之后每次双击 `开始游戏.cmd`；双击 `检查更新.cmd` 查更新。  
 （需要你自己的星铁客户端；本包不含游戏本体。详见包内 `说明.txt`。）
@@ -45,9 +53,9 @@
 | 附件 | 用途 |
 | --- | --- |
 | `StarNest-0.10.1-win-x64.zip` | 可玩包（16.5MB）→ 解压到新目录（如 `D:\StarNest-0.10.1\`） |
-| `StarNest-0.10.1-oneclick-win-x64.zip` | 一键包（125.4MB，推荐）→ 解压后双击 `开始游戏.cmd` |
+| `StarNest-0.10.1-oneclick-rev5-win-x64.zip` | 一键包（125.4 MiB，推荐）→ 解压后双击 `开始游戏.cmd` |
 | `StarNest-0.10.1-source.zip` | 对应源码（AGPL-3.0；含 LICENSE / MODIFICATIONS / docs/ONBOARDING.md） |
-| `StarNest-CheckUpdate.zip` | 检查更新小工具：解压后把它放到可玩包目录（与 `manifest.json` 同级）双击 `StarNest-CheckUpdate.cmd` |
+| `StarNest-CheckUpdate-rev5.zip` | 检查更新小工具：解压后把它放到可玩包目录（与 `manifest.json` 同级）双击 `StarNest-CheckUpdate.cmd` |
 
 ## 第一次玩（简版）
 
@@ -57,7 +65,7 @@
 
 ## 检查更新
 
-- 把 `StarNest-CheckUpdate.zip` 解压到可玩包目录（与 `manifest.json` 同级），双击 `StarNest-CheckUpdate.cmd`：读取本仓 `latest.json` → `已是最新：0.10.1` 或 `发现新版本`（说明、下载页、sha256）。
+- 把 `StarNest-CheckUpdate-rev5.zip` 解压到可玩包目录（与 `manifest.json` 同级），双击 `StarNest-CheckUpdate.cmd`：读取本仓 `latest.json` → `已是最新：0.10.1` 或 `发现新版本`（说明、下载页、sha256）。
 - 也可命令行：`powershell -NoProfile -ExecutionPolicy Bypass -File .\StarNest-CheckUpdate.ps1`（`-Json` 机器可读）。
 - 有 GitHub 账号的同学也可以在私有主仓点 **Watch → Custom → Releases only**；没账号就靠 Check-Update 脚本。
 - 脚本只读本仓 `latest.json`，不上传、不自动下载执行。
