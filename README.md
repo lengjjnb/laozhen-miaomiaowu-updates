@@ -13,6 +13,15 @@
 
 本次修复 Windows PowerShell 5.1 解析启动和检查更新脚本失败、覆盖升级沿用旧资源缓存的问题。启动器及服务端二进制未变。已用隔离练习档测试首次初始化和覆盖升级，未实测游戏登录。
 
+### ⚠️ 加载卡 0% / 弹出只有 ✓ 的空白确认框 → DesignData 配置表修复包
+
+- **现象**：StarNest 服务端/登录都正常（日志有 `Combo login validated`），客户端却卡在加载 0%，弹出一个只有 ✓ 的空白确认框，点完游戏重启。
+- **原因**：客户端 `Player.log` 报 `[DesignData] failed to load text file BakedConfig/ExcelOutput/Textmap_cn.binary_header.bytes` → 这份 4.7.55 客户端的 **DesignData 配置表不完整/版本不对**，不是登录或服务端问题。
+- **下载**：[StarNest-DesignData-4.7.55.zip（约 81.4 MB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.1/StarNest-DesignData-4.7.55.zip)　sha256 `6A914D0490D4FE0CED478483118397E0784A21B09EE1AC3AE8155CEB20F66B9A`
+- **用法**：**关闭游戏** → 解压覆盖到你的 4.7.55 客户端根目录（即 `StarRail_4.7.55\`，里面应有 `StarRail_Data\`）→ 覆盖前先备份原目录 → 重新从 StarNest 启动。
+- 它同时覆盖 `StarRail_Data\Persistent\DesignData\Windows\` 与 `StarRail_Data\StreamingAssets\DesignData\Windows\` 两处（包内 `DesignData-README.txt` 有说明）。解压后应为 Persistent 9 个文件（约 208 MB）、StreamingAssets 46 个文件（约 3.9 MB）。
+- 来源：qiming 的 4.7.55 客户端（pkg_version SHA-256 `1641014BC888B6C2AEF812B1C859892A761DD24FCB7E2203192F075018C9025A`）；zip 内 57 个文件逐项 sha256 与其 manifest 一致。
+
 👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.1
 
 - **本版重点**：词缀按 4.7.51 配置表权威生效（`RuleParamList` + `GridFightAffixEffects`）；梦境交织「连接」修复（字段 10 / `SetMemberLinkByRoleIds` + `RoleIdList`）；靴履收藏家 110202、佩佩人口、聚光灯、执行闸；**星巢工坊**换原版属性/命途图标、修好词条属性名、遗器可自填数值；M7.5 D1–D4。
