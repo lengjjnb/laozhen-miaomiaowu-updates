@@ -16,7 +16,7 @@ function Find-LocalManifest {
     }
     $candidates = @()
     $cwd = (Get-Location).Path
-    if ($StartDir) { $candidates += (Join-Path $StartDir 'manifest.json'); $candidates += (Join-Path $StartDir 'releases\0.10.4\manifest.json') }
+    if ($StartDir) { $candidates += (Join-Path $StartDir 'manifest.json'); $candidates += (Join-Path $StartDir 'releases\0.10.5\manifest.json') }
     $candidates += (Join-Path $cwd 'manifest.json')
     $parent = Split-Path -Parent $cwd
     if ($parent) { $candidates += (Join-Path $parent 'manifest.json') }

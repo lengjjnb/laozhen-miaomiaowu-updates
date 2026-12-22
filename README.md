@@ -3,7 +3,16 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## ⭐ 星巢 StarNest 0.10.4（工坊：光锥名字 + 图标）· 最新
+## ⭐ 星巢 StarNest 0.10.5（工坊：遗器/星魂 图标 + 名字）· 最新
+
+👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.5
+
+- **0.10.5 工坊**：遗器槽位显示**遗器图标**（196 件）＋套装名补齐（补 134「贪噬禁果的异端」、330「亚空异容所」）；新增 **星魂名字+图标**（654 条，卡面显示如「用鼓点，让群星律动」+ emblem）。
+- **图标需放数据根**：`srtools-assets/relics/<relicId>.png`、`srtools-assets/eidolons/<rankId>.png`（已放好；1514/1515 等 7 个新角色星魂图暂缺，回退占位）。
+- **一键包（推荐，rev9，125.4 MiB）**：`StarNest-0.10.5-oneclick-win-x64.zip`　·　**可玩包**：`StarNest-0.10.5-win-x64.zip`　·　**源码**：`StarNest-0.10.5-source.zip`　·　**检查更新**：`StarNest-CheckUpdate.zip`
+- 0.10.4 光锥名字/图标、0.10.3 进战黑屏词缀过滤、0.10.2 六项照旧。
+
+## 星巢 StarNest 0.10.4（工坊：光锥名字 + 图标）· 历史
 
 👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.4
 
