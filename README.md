@@ -3,7 +3,16 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## ⭐ 星巢 StarNest 0.10.2（GF47 六项修复）· 最新
+## ⭐ 星巢 StarNest 0.10.3（GF47 热修：进战黑屏）· 最新
+
+👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.3
+
+- **0.10.3 热修**：0.10.2 进货币战争战斗**黑屏**（客户端 `Can't Find Ability Config StageAbility_GridFight_MonsterTag_4001`）→ 4.7.55 客户端 Ability 表没有 MonsterTag_4001–4009；服务端不再发送绑定这些 Ability 的 35304001–35304013 词缀 buff（3008 免死金牌、4002 正当防卫 等）。词缀仍在词条列表，仅这组词缀的战内 buff 暂缺。旧局带 3008 的也生效。
+- **一键包（推荐，rev7，125.4 MiB）**：`StarNest-0.10.3-oneclick-win-x64.zip`　·　**可玩包**：`StarNest-0.10.3-win-x64.zip`　·　**源码**：`StarNest-0.10.3-source.zip`　·　**检查更新**：`StarNest-CheckUpdate.zip`
+- ⚠️ 黑屏修复是离线+回包级验证（804/804），**未在 4.7.55 实机确认**；请实测反馈。
+- 已知：0.10.2 的六项仍在「实机逐项待验」状态；DesignData 4.7.55 修复包在 v0.10.1 Release 附件。
+
+## 星巢 StarNest 0.10.2（GF47 六项修复）· 历史
 
 👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.2
 
