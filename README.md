@@ -3,7 +3,26 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## ⭐ 星巢 StarNest 0.10.5（工坊：遗器/星魂 图标 + 名字）· 最新
+## 星巢 0.10.12 GF53.6 测试版 · 星巢衣橱 0.2.0
+
+**[查看本轮发布说明与全部附件](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.12-gf53.6)**　适用于 Windows x64 和 4.7.55 本地测试客户端。稳定版仍为 0.10.5。
+
+| 下载 | 怎么用 |
+| --- | --- |
+| [0.10.5 一键底包](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.5/StarNest-0.10.5-oneclick-win-x64.zip) | 首次安装先完整解压。已有完整一键包可跳过。 |
+| [0.10.12 私服测试补丁](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/StarNest-0.10.12-GF53.6-test-win-x64.zip) | 含服务端和启动器。解压到一键包根目录，双击 **开始原位花萼.cmd**。 |
+| [星巢衣橱便携版](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/StarNest-Wardrobe-0.2.0-portable-win-x64.zip) | 可选。解压到同一目录，双击 **启动衣橱.cmd**。内含两种教程。 |
+| [在线阅读图文教程](docs/StarNest-Wardrobe-0.2.0-Guide.pdf) · [下载 PDF](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/StarNest-Wardrobe-0.2.0-Guide.pdf) · [下载互动 HTML](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/StarNest-Wardrobe-0.2.0-Guide.html) | 互动教程下载后用浏览器打开，可离线练习导入、搭配和还原。 |
+
+**测试前**请正常停服、退出旧启动器并备份测试档。两个新脚本应与 `开始游戏.cmd` 并排。测试版创建或沿用 `TestData-GF53`，无需安装中间版本。`开始游戏.cmd` 仍启动稳定版。不要同时运行两个版本。
+
+**自定义敌人**回到地图原有拟造花萼。先在工坊「怪物设置 → 自定义敌人」点击「应用到游戏」，再传送到花萼点「挑战」。红钻旁的额外入口已撤下。请勿用扫荡测试，正常刷材料前请关闭自定义覆盖。
+
+**衣橱首次打开是空的**。本次不提供服装 MOD、个人搭配、第三方管理器或游戏客户端。服装另行获取，单件 ZIP 或 7Z 可拖入衣橱。只整理搭配无需启动游戏。游戏内换装的版本和设置要求见图文教程。
+
+[校验清单](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/SHA256SUMS.txt) · [星巢源码](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/StarNest-0.10.12-GF53.6-source.zip) · [衣橱源码和测试](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.10.12-gf53.6/StarNest-Wardrobe-0.2.0-source.zip) · [提交反馈](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/issues)（请勿公开存档、个人信息或密钥）
+
+## 星巢 StarNest 0.10.5 · 当前稳定版
 
 👉 **下载页（免 GitHub 账号）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.5
 
@@ -75,7 +94,7 @@
 - **问题反馈**：有 GitHub 账号可直接在 [Issues](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/issues) 提交；没有账号按教程把内容发给 qiming。
 - 需要 Windows x64 + .NET 10 桌面运行时；普通权限运行即可。语音对话走 Gemini Live（需自备 API Key）。
 
-## 📖 使用教程（先看这个）
+## 货币战争 AI 控制台教程
 
 - **AI 控制台使用教程（Markdown）**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.md
 - **同内容 Word 版**：https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/main/使用教程.docx
@@ -83,7 +102,7 @@
 
 内容：怎么呼出控制台、全部动作的示例说法、深坑与上限、**DeepSeek 云端兜底怎么开**、**让 DeepSeek 帮你出主意的可复制提示词**、常见问题、一页速查卡。
 
-## ⭐ 一键包（推荐，最省事）
+## 0.10.1 历史一键包
 
 > 请选择 rev5。已安装 0.10.1 一键包的用户只需覆盖上方修复补丁。
 
@@ -92,7 +111,7 @@
 内置便携 .NET 运行库 + Resource.bin + **CyreneLauncher（游戏入口）** + **120 帧解锁** + 一键脚本：不用装 .NET、不用自己 init、不用另外下启动器。首次按提示在 CyreneLauncher 里选「自定义网址 → http://127.0.0.1:21011」；之后每次双击 `开始游戏.cmd`；双击 `检查更新.cmd` 查更新。  
 （需要你自己的星铁客户端；本包不含游戏本体。详见包内 `说明.txt`。）
 
-## 下载最新版 v0.10.1
+## 0.10.1 历史附件
 
 👉 https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.1
 
@@ -103,7 +122,7 @@
 | `StarNest-0.10.1-source.zip` | 对应源码（AGPL-3.0；含 LICENSE / MODIFICATIONS / docs/ONBOARDING.md） |
 | `StarNest-CheckUpdate-rev5.zip` | 检查更新小工具：解压后把它放到可玩包目录（与 `manifest.json` 同级）双击 `StarNest-CheckUpdate.cmd` |
 
-## 第一次玩（简版）
+## 0.10.1 手动安装（历史）
 
 1. 下载 `StarNest-0.10.1-win-x64.zip` 解压到新目录；需要 Windows x64 + [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) + 自己的星铁客户端。
 2. 自备兼容的 `Resource.bin`（本仓库/Release 不含游戏资源；找发给你的人要配套一份）。
