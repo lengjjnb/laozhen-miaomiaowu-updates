@@ -3,17 +3,19 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## 星巢 4.8.51 · W1 测试补丁
+## 星巢 4.8.51 · W2 测试补丁
 
-已有 [0.11.0-beta4851 完整一键包](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-oneclick-20261225) 的同学可安装 **[W1 补丁（3.76 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w1/StarNest-0.11.0-beta4851-W1-patch-win-x64.zip)**。先备份和停服，检查显示「原版」再安装。仅服务端和 4.7.55 不适用。稳定版通道不变。
+**[下载 W2 联合补丁（6.61 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w2/StarNest-4851-W2-Auto.zip)** · [更新说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w2) · [手动安装与 AI 指南](docs/StarNest-4851-W2.md) · [机器可读清单](docs/StarNest-4851-W2.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w2/SHA256SUMS.txt)
 
-[更新说明与回退](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w1) · [手动安装与 AI 指南](docs/StarNest-4851-W1.md) · [机器可读清单](docs/StarNest-4851-W1.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w1/SHA256SUMS.txt)
+适用于 [0.11.0-beta4851 完整一键包](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-oneclick-20261225) 原版和 [W1](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w1)。先留存档快照，保存停服，退出相关程序，完整解压后把正在用的星巢根目录拖到「00-一键更新到W2.cmd」。稳定版、单独服务端及 4.7.55 不适用。
+
+- 我见奇旅可在缺少大厅落点时从指南进入战斗区。只有移动、没有操作栏时，在工坊顶部点「我见奇旅 → 读取进度 → 立即开战」。如需返回，可选「离开战斗区」。混沌回忆 11、12 层可在「怪物设置」选择两队进场。
+- 角色加强与奇缘星魂从工坊顶部进入。四人加强和两套新内圈仍在测试。原生锁图标和技能实际效果待实机核对。
+- 反馈时，在游戏在线状态点「反馈 → 生成存档文档 → 保存存档文档 ZIP」。仅私发给维护者，勿上传到公开页面。诊断文档无法恢复存档。
 
 可直接复制给能操作本机的 AI
 
-> 请按 https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w1/docs/StarNest-4851-W1.md 帮我检查并安装星巢 W1。先确认安装目录、存档快照和版本校验，再安装并复查。遇到未停服、多份安装、版本不符或本地改动就停下告诉我。保留账号、存档和 MOD。
-
-本次更新工坊入口、角色开关、内圈选择及挑战逻辑。四人加强和两套新内圈仍在测试，「我见奇旅」指南传送仍待修复。
+> 请按 https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w2/docs/StarNest-4851-W2.md 检查并更新我正在用的星巢 4.8.51 到 W2。先核对快捷方式目标、停服状态、独立存档快照、补丁哈希和当前版本。有多份安装且无法确认目标，或任一校验失败时，停下来告诉我。保留存档、设置和 MOD。完成后复核 W2 清单及本机工坊。
 
 ## 星巢 0.10.12 GF53.6 测试版 · 星巢衣橱 0.2.0
 
