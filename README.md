@@ -3,7 +3,17 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## 星巢 4.8.51 · W3「我见奇旅」测试补丁
+## 星巢 4.8.51 · W3 hall10 测试版
+
+**[下载 hall10 增量补丁（1.45 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall10/StarNest-4851-W3-hall10.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall10) · [安装与回退](docs/StarNest-4851-W3-hall10.md) · [机器可读清单](docs/StarNest-4851-W3-hall10.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall10/SHA256SUMS.txt)
+
+适用于已装 **W3 hall7** 的用户。修正「吉星赐福」连续强化时卡片越选越少的问题，兼容开拓者当前命途编号。服务端回归通过，游戏内的首页输入、强化与刷新仍待实测。W2 用户请先按下方说明安装 hall7。
+
+可复制给能操作本机的 AI
+
+> 请按 [星巢 W3 hall10 测试版指南](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall10/docs/StarNest-4851-W3-hall10.md) 和 [版本清单](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall10/docs/StarNest-4851-W3-hall10.json) 检查当前星巢 4.8.51 安装。在本机先定位目标根目录，确认用户已退出游戏、正常保存停服、留有可用的独立存档备份并关闭启动器和换装工具。只对清单与资源完整匹配的公版 W3 hall7 安装 hall10，已是 hall10 就只检查。核对补丁 SHA-256 为 `F9BD32C78D8A7DFE84EA3666C425FF4F4F4BD8FC285A8FF8B692255676A080EE`，完整解压后按指南检查、安装、复查。保留所有程序备份和存档，不要强制覆盖、改客户端、上传玩家文件或清理其他入口。版本、路径、备份、校验或占用状态异常就停止，报告当前情况。完成后告诉我实际版本、检查结果和回退办法。
+
+## 星巢 4.8.51 · W3 hall7 前置补丁
 
 **仅供已安装 W2 的玩家自选测试。** 活动页可能无响应，进场后可能缺少操作栏。新版已通过服务端模拟，仍待实机确认。原版或 W1 请先按下方 W2 说明更新。
 
