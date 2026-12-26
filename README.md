@@ -3,6 +3,18 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
+## 星巢 4.8.51 · W1 测试补丁
+
+已有 [0.11.0-beta4851 完整一键包](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-oneclick-20261225) 的同学可安装 **[W1 补丁（3.76 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w1/StarNest-0.11.0-beta4851-W1-patch-win-x64.zip)**。先备份和停服，检查显示「原版」再安装。仅服务端和 4.7.55 不适用。稳定版通道不变。
+
+[更新说明与回退](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w1) · [手动安装与 AI 指南](docs/StarNest-4851-W1.md) · [机器可读清单](docs/StarNest-4851-W1.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w1/SHA256SUMS.txt)
+
+可直接复制给能操作本机的 AI
+
+> 请按 https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w1/docs/StarNest-4851-W1.md 帮我检查并安装星巢 W1。先确认安装目录、存档快照和版本校验，再安装并复查。遇到未停服、多份安装、版本不符或本地改动就停下告诉我。保留账号、存档和 MOD。
+
+本次更新工坊入口、角色开关、内圈选择及挑战逻辑。四人加强和两套新内圈仍在测试，「我见奇旅」指南传送仍待修复。
+
 ## 星巢 0.10.12 GF53.6 测试版 · 星巢衣橱 0.2.0
 
 **[查看本轮发布说明与全部附件](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.10.12-gf53.6)**　适用于 Windows x64 和 4.7.55 本地测试客户端。稳定版仍为 0.10.5。

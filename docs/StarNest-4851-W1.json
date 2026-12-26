@@ -1,0 +1,49 @@
+{
+  "product": "StarNest",
+  "tag": "v0.11.0-beta4851-w1",
+  "channel": "prerelease",
+  "platform": "win-x64",
+  "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w1",
+  "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w1/docs/StarNest-4851-W1.md",
+  "base": {
+    "tag": "v0.11.0-beta4851-oneclick-20261225",
+    "asset": "StarNest-0.11.0-beta4851-oneclick-win-x64.zip",
+    "mode": "Candidate",
+    "version": "0.11.0-beta4851",
+    "oneClickZipSha256": "4FDBBB6CBBB643F6CF81F25C54367D659EE832CD2C4D4DA60F4513FE2AACC193",
+    "manifest": "releases/0.11.0/manifest.json",
+    "manifestSha256": "40A02028B427AA982B99BF7696CB715D84815A97E9CB1B1FDD7D90814082F3F2",
+    "resource": "Resource.bin",
+    "resourceSha256": "9789575D2C97F8A536E5F793E924F41767C9E8F79C8B997A560EEF0793A97F86",
+    "portableHost": "runtime/dotnet.exe",
+    "portableHostSha256": "21A46F1E5235CF4E844B9DE5429F0E198B9C97A41F0503A66442F1D639CA3EE6"
+  },
+  "patch": {
+    "asset": "StarNest-0.11.0-beta4851-W1-patch-win-x64.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w1/StarNest-0.11.0-beta4851-W1-patch-win-x64.zip",
+    "size": 3941061,
+    "sha256": "51872E0BDF1EA5BA6915089505FE361AAF487B09510D22A15FC2E77A149221D1",
+    "tool": "StarNest-4851-Workshop-Patch/tool/StarNest.Update.dll",
+    "actions": [
+      "Check",
+      "Install",
+      "Restore"
+    ],
+    "targetManifestSha256": "DD6E0CB9BBDA1AEBC76B3191A5F4B73E11C9D6B4B7938955E14BC7248B665B65",
+    "fileCountInManifest": 85,
+    "programBackup": "StarNest-Backup-4851-W1"
+  },
+  "safety": {
+    "requiresSaveSnapshot": true,
+    "requiresStoppedGameAndServices": true,
+    "stopIfMismatch": true,
+    "allowForcedOverwrite": false,
+    "restoreAffectsSaves": false,
+    "disableAndSyncTrialEnhancementsBeforeRestore": [
+      1222,
+      1203,
+      1315,
+      1317
+    ]
+  }
+}
