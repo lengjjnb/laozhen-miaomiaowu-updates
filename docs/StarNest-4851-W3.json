@@ -1,0 +1,104 @@
+{
+  "product": "StarNest",
+  "tag": "v0.11.0-beta4851-w3",
+  "channel": "prerelease",
+  "platform": "win-x64",
+  "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3",
+  "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3/docs/StarNest-4851-W3.md",
+  "base": {
+    "tag": "v0.11.0-beta4851-w2",
+    "version": "0.11.0-beta4851",
+    "mode": "Candidate",
+    "manifest": "releases/0.11.0/manifest.json",
+    "manifestSha256": "F6DA3CDEBC8C6FC071DD451C0C0F46BBD9353EC9D6B864032880849DFAA3A86E",
+    "resource": "Resource.bin",
+    "resourceSha256": "9789575D2C97F8A536E5F793E924F41767C9E8F79C8B997A560EEF0793A97F86",
+    "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w2/docs/StarNest-4851-W2.md",
+    "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w2"
+  },
+  "acceptedManifests": {
+    "W2": "F6DA3CDEBC8C6FC071DD451C0C0F46BBD9353EC9D6B864032880849DFAA3A86E",
+    "W3": "9F007626877E52B883B81E5C9A40E28E546F905ADC4B14A47883C87A6DC51F28"
+  },
+  "prerequisiteForOriginalOrW1": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w2/docs/StarNest-4851-W2.md",
+  "patch": {
+    "asset": "StarNest-4851-W3-hall7.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3/StarNest-4851-W3-hall7.zip",
+    "size": 2474742,
+    "sha256": "9EBAF02103D9A5C790D79EBB884E46631F3BCF600B314135A1E7AAE068000259",
+    "folder": "StarNest-4851-W3-hall7",
+    "commands": {
+      "Check": "01-检查版本.cmd",
+      "Install": "02-安装W3.cmd",
+      "Restore": "03-回退至W2.cmd"
+    },
+    "arguments": [
+      "<StarNestRoot>",
+      "--no-pause"
+    ],
+    "actions": [
+      "Check",
+      "Install",
+      "Restore"
+    ],
+    "automaticUpgradeFrom": [
+      "W2"
+    ],
+    "alreadyCurrent": "W3",
+    "targetManifestSha256": "9F007626877E52B883B81E5C9A40E28E546F905ADC4B14A47883C87A6DC51F28",
+    "fileCountInManifest": 85,
+    "changedFiles": [
+      {
+        "path": "server/March7thHoney.GameServer.dll",
+        "fromSha256": "25EBF4996160FF478DD02AD250C78B02E1F8A6884034597810D248DE43AE3B81",
+        "toSha256": "30F4D6509E8D5D26F46AED313F643CA18B4819C31C7603EA8FDFDE8F8F8DB020"
+      },
+      {
+        "path": "server/WebServer.dll",
+        "fromSha256": "523F0EB2E16D260E4A99F798658149FCFF706E79CAA8D2EA77B7084D5E7BFAAF",
+        "toSha256": "B8F625CB633C5B11DCE9D515950CF26016EBD52B433F633A4A09254763A8A445"
+      }
+    ],
+    "programBackups": [
+      "StarNest-Backup-4851-W3/9F007626877E52B883B81E5C9A40E28E546F905ADC4B14A47883C87A6DC51F28"
+    ]
+  },
+  "rollback": [
+    {
+      "fromVersion": "W3",
+      "toVersion": "W2",
+      "command": "StarNest-4851-W3-hall7/03-回退至W2.cmd",
+      "requiresBackup": true
+    }
+  ],
+  "safety": {
+    "requiresSaveSnapshot": true,
+    "requiresStoppedGameAndServices": true,
+    "stopIfMismatch": true,
+    "allowForcedOverwrite": false,
+    "restoreAffectsSaves": false,
+    "uploadPlayerFiles": false
+  },
+  "verification": {
+    "clientVerified": false,
+    "serverSimulationPassed": true,
+    "pendingClientChecks": [
+      "Guide/ESC",
+      "Map interaction",
+      "Stage selection",
+      "Battle HUD",
+      "Attack",
+      "Settlement",
+      "Reentry"
+    ]
+  },
+  "source": {
+    "asset": "StarNest-0.11.0-beta4851-W3-source-patch.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3/StarNest-0.11.0-beta4851-W3-source-patch.zip",
+    "size": 113969,
+    "sha256": "CF7683752815BAEC7FCC10C5FA0421EFB9BF1E420EC3BBD4EC90C7CFEBE2FA59",
+    "base": "v0.11.0-beta4851-w2",
+    "baseUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w2/StarNest-0.11.0-beta4851-W2-source-patch.zip",
+    "baseSha256": "22A4AF3E88961F45BD22B8EB563A30F1BFDB88D65AED21B1848DB31A94287A2B"
+  }
+}

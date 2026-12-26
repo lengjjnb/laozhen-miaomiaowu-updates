@@ -3,6 +3,18 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
+## 星巢 4.8.51 · W3「我见奇旅」测试补丁
+
+**仅供已安装 W2 的玩家自选测试。** 活动页可能无响应，进场后可能缺少操作栏。新版已通过服务端模拟，仍待实机确认。原版或 W1 请先按下方 W2 说明更新。
+
+**[下载 W3 增量补丁（2.36 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3/StarNest-4851-W3-hall7.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3) · [安装、回退与 AI 指南](docs/StarNest-4851-W3.md) · [机器可读清单](docs/StarNest-4851-W3.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3/SHA256SUMS.txt)
+
+W3 从指南进入异容所，建队后服务端支持本档自由选关，仍有强化可选时能重复刷新。**仅 W2 保留下文提到的工坊奇旅入口。** W3 已移除该面板，保留角色、怪物设置与反馈功能。
+
+可复制给能操作本机的 AI
+
+> 请按 https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3/docs/StarNest-4851-W3.md 检查并更新我正在使用的星巢 4.8.51 到 W3 测试版。先从快捷方式确认安装目录，核实已有可恢复的存档快照、游戏和相关程序已正常退出、服务已保存停服。只接受说明里的官方版本，原版或 W1 先按 W2 指南更新并复核。核对包和清单的 SHA-256 后再逐步执行。多份安装无法确定目标、任何校验失败或版本不符就停下来说明。保留存档、设置、MOD 和备份，不强关进程、不上传个人文件。完成后报告当前清单、检查结果、回退位置和待实测项。
+
 ## 星巢 4.8.51 · W2 测试补丁
 
 **[下载 W2 联合补丁（6.61 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w2/StarNest-4851-W2-Auto.zip)** · [更新说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w2) · [手动安装与 AI 指南](docs/StarNest-4851-W2.md) · [机器可读清单](docs/StarNest-4851-W2.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w2/SHA256SUMS.txt)
