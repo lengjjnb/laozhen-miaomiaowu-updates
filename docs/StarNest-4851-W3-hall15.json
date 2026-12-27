@@ -1,0 +1,109 @@
+{
+  "product": "StarNest",
+  "tag": "v0.11.0-beta4851-w3-hall15",
+  "channel": "prerelease",
+  "platform": "win-x64",
+  "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall15",
+  "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall15/docs/StarNest-4851-W3-hall15.md",
+  "base": {
+    "tag": "v0.11.0-beta4851-w3-hall10",
+    "version": "0.11.0-beta4851",
+    "mode": "Candidate",
+    "manifest": "releases/0.11.0/manifest.json",
+    "manifestSha256": "C5CB143694AC4F46FDCA4E3A261B82933087F8E95E0F53FAD4507D4603FB6008",
+    "resource": "Resource.bin",
+    "resourceSha256": "9789575D2C97F8A536E5F793E924F41767C9E8F79C8B997A560EEF0793A97F86",
+    "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall10/docs/StarNest-4851-W3-hall10.md",
+    "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall10"
+  },
+  "acceptedManifests": {
+    "hall10": "C5CB143694AC4F46FDCA4E3A261B82933087F8E95E0F53FAD4507D4603FB6008",
+    "hall15": "91A64114713628385607A2499AE69101273ACBC7A1DB93DFC1439DD6CC2A6E39"
+  },
+  "prerequisiteForOriginalOrW1": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w2/docs/StarNest-4851-W2.md",
+  "prerequisiteForW2": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3/docs/StarNest-4851-W3.md",
+  "prerequisiteForHall7": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall10/docs/StarNest-4851-W3-hall10.md",
+  "patch": {
+    "asset": "StarNest-4851-W3-hall15.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/StarNest-4851-W3-hall15.zip",
+    "size": 1638036,
+    "sha256": "3C92E5CA9BC571914B4A5136A814C11614E80238F59100251218256461CB34A3",
+    "folder": "StarNest-4851-W3-hall15",
+    "commands": {
+      "Check": "01-检查版本.cmd",
+      "Install": "02-安装hall15.cmd",
+      "Restore": "03-回退至hall10.cmd"
+    },
+    "arguments": [
+      "<StarNestRoot>",
+      "--no-pause"
+    ],
+    "actions": [
+      "Check",
+      "Install",
+      "Restore"
+    ],
+    "automaticUpgradeFrom": [
+      "hall10"
+    ],
+    "alreadyCurrent": "hall15",
+    "targetManifestSha256": "91A64114713628385607A2499AE69101273ACBC7A1DB93DFC1439DD6CC2A6E39",
+    "fileCountInManifest": 85,
+    "changedFiles": [
+      {
+        "path": "server/March7thHoney.Command.dll",
+        "fromSha256": "2693CAAAB70574904F018E104515DC5B183A7C583D14550CBD746F6615B224E7",
+        "toSha256": "E745645A598A8C60EBD73FC5A4DF7F431EEBAA0C75E8BA925309A3FB34B8AB69"
+      },
+      {
+        "path": "server/March7thHoney.GameServer.dll",
+        "fromSha256": "E782563E49AE852E9E6FD6BB795AEC230DF47F1F5CC5191EA8E1C0894D6A4D9B",
+        "toSha256": "C70E040C4841B9C525079FF22711BFD4EE47EE27A9FFEEB492E2E8327D3ECF22"
+      }
+    ],
+    "programBackups": [
+      "StarNest-Backup-4851-W3/91A64114713628385607A2499AE69101273ACBC7A1DB93DFC1439DD6CC2A6E39"
+    ]
+  },
+  "rollback": [
+    {
+      "fromVersion": "hall15",
+      "toVersion": "hall10",
+      "command": "StarNest-4851-W3-hall15/03-回退至hall10.cmd",
+      "requiresBackup": true
+    }
+  ],
+  "safety": {
+    "requiresSaveSnapshot": true,
+    "requiresStoppedGameAndServices": true,
+    "stopIfMismatch": true,
+    "allowForcedOverwrite": false,
+    "restoreAffectsSaves": false,
+    "uploadPlayerFiles": false
+  },
+  "verification": {
+    "clientVerified": false,
+    "serverSimulationPassed": true,
+    "observed": [
+      "Initial guide entry from Base Zone",
+      "Repeat transfer held"
+    ],
+    "knownLimitations": [
+      "Reopen requires game relogin and guide from Base Zone"
+    ],
+    "pendingClientChecks": [
+      "Manual journey finish and confirmation",
+      "Repeated reentry without relogin",
+      "Character rerolls and optional modes"
+    ]
+  },
+  "source": {
+    "asset": "StarNest-0.11.0-beta4851-W3-hall15-source-patch.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/StarNest-0.11.0-beta4851-W3-hall15-source-patch.zip",
+    "size": 119957,
+    "sha256": "794A09DA341F60F333312BAF00FC66E60F6DD98E5C4ED960DE819E5E485A5273",
+    "base": "v0.11.0-beta4851-w3-hall10",
+    "baseUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall10/StarNest-0.11.0-beta4851-W3-hall10-source-patch.zip",
+    "baseSha256": "B69C05471FA54FE6B0591B8F63AAF14B280FE0EF2434F4FF856D43CB0C60449B"
+  }
+}

@@ -3,7 +3,17 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## 星巢 4.8.51 · W3 hall10 测试版
+## 星巢 4.8.51 · W3 hall15 测试版
+
+**[下载 hall15 增量补丁（1.56 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/StarNest-4851-W3-hall15.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall15) · [安装与回退](docs/StarNest-4851-W3-hall15.md) · [版本清单](docs/StarNest-4851-W3-hall15.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/SHA256SUMS.txt)
+
+适用于 **公版 W3 hall10**。早期版本按指南逐级更新。「我见奇旅」默认逐关推进、每轮强化三次刷新，可在游戏内切换自由选关与无限刷新。**退出后再次打开首页仍需重登游戏，从基座舱段走指南。** 已增加重复传送保护，「旅途完成」确认按钮仍待实机验证。
+
+可复制给能操作本机的 AI
+
+> 请按 [星巢 W3 hall15 指南](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall15/docs/StarNest-4851-W3-hall15.md) 和 [版本清单](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall15/docs/StarNest-4851-W3-hall15.json) 检查本机星巢 4.8.51。先确认目标根目录、游戏已退出、服务已保存停止、存档另有可用备份、启动器及换装工具已关闭。只对清单和资源完整匹配的公版 W3 hall10 安装 hall15，已有 hall15 就只复查。补丁 SHA-256 应为 `3C92E5CA9BC571914B4A5136A814C11614E80238F59100251218256461CB34A3`。完整解压后按指南检查、安装、复查。路径、版本、占用、备份或校验异常请停止并说明。保留现有存档和程序备份，不强制覆盖、不修改客户端、不上传玩家文件。完成后说明实际版本、验证结果、二次进入方法及回退步骤。
+
+## 星巢 4.8.51 · W3 hall10 前置补丁
 
 **[下载 hall10 增量补丁（1.45 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall10/StarNest-4851-W3-hall10.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall10) · [安装与回退](docs/StarNest-4851-W3-hall10.md) · [机器可读清单](docs/StarNest-4851-W3-hall10.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall10/SHA256SUMS.txt)
 
