@@ -3,7 +3,17 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## 星巢 4.8.51 · W3 hall15 测试版
+## 星巢 4.8.51 · W3 GF7 货币战争 2.2 测试版
+
+**[下载 GF7 增量补丁（8.53 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-gf7/StarNest-4851-W3-GF7.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-gf7) · [安装与回退](docs/StarNest-4851-W3-GF7.md) · [版本清单](docs/StarNest-4851-W3-GF7.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-gf7/SHA256SUMS.txt)
+
+从 **公版 W3 hall15** 直接升级。开放 A8-30，按 F8 可用命令方块 M7.5 调节难度（1 至 999，301 起为本地扩展）。补上二星流萤命途选择，修正终末主升星时的商店数据同步。旧局已选形态保持不变。二星选择与商店刷新仍待实机确认。
+
+可复制给能操作本机的 AI
+
+> 请按 [GF7 安装指南](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-gf7/docs/StarNest-4851-W3-GF7.md) 和 [版本清单](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-gf7/docs/StarNest-4851-W3-GF7.json) 检查星巢 4.8.51。先核对目标根目录，确认游戏已退出、服务已保存停止、另有可用存档备份、启动器和换装工具已关闭。只给匹配公版 W3 hall15 的目录安装 GF7，已有 GF7 就只复查。核对程序补丁 SHA-256 为 `9625287CB27275414D44E8C51977BF9260DC01C14BE1EDC7AF213D3DBA3BFE77`，完整解压后依次检查、安装、复查。版本、路径、占用、备份或校验不符就停止并报告。保留原档和全部程序备份，不强行覆盖、不修改游戏客户端、不上传玩家文件。完成后说明检查结果和回退步骤。
+
+## 星巢 4.8.51 · W3 hall15 前置补丁
 
 **[下载 hall15 增量补丁（1.56 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/StarNest-4851-W3-hall15.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall15) · [安装与回退](docs/StarNest-4851-W3-hall15.md) · [版本清单](docs/StarNest-4851-W3-hall15.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/SHA256SUMS.txt)
 

@@ -1,0 +1,181 @@
+{
+  "product": "StarNest",
+  "tag": "v0.11.0-beta4851-w3-gf7",
+  "channel": "prerelease",
+  "platform": "win-x64",
+  "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-gf7",
+  "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-gf7/docs/StarNest-4851-W3-GF7.md",
+  "base": {
+    "tag": "v0.11.0-beta4851-w3-hall15",
+    "version": "0.11.0-beta4851",
+    "mode": "Candidate",
+    "manifest": "releases/0.11.0/manifest.json",
+    "manifestSha256": "91A64114713628385607A2499AE69101273ACBC7A1DB93DFC1439DD6CC2A6E39",
+    "resource": "Resource.bin",
+    "resourceSha256": "9789575D2C97F8A536E5F793E924F41767C9E8F79C8B997A560EEF0793A97F86",
+    "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall15/docs/StarNest-4851-W3-hall15.md",
+    "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4851-w3-hall15"
+  },
+  "acceptedManifests": {
+    "hall15": "91A64114713628385607A2499AE69101273ACBC7A1DB93DFC1439DD6CC2A6E39",
+    "GF7": "EBAFF180B5AA6316E4FC8BC6B038713882E26CFBD530EAE5BB19AB31BB7EDD8F"
+  },
+  "prerequisiteForOriginalOrW1": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w2/docs/StarNest-4851-W2.md",
+  "prerequisiteForW2": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3/docs/StarNest-4851-W3.md",
+  "prerequisiteForHall7": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall10/docs/StarNest-4851-W3-hall10.md",
+  "prerequisiteForHall10": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4851-w3-hall15/docs/StarNest-4851-W3-hall15.md",
+  "patch": {
+    "asset": "StarNest-4851-W3-GF7.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-gf7/StarNest-4851-W3-GF7.zip",
+    "size": 8942729,
+    "sha256": "9625287CB27275414D44E8C51977BF9260DC01C14BE1EDC7AF213D3DBA3BFE77",
+    "folder": "StarNest-4851-W3-GF7",
+    "commands": {
+      "Check": "01-检查版本.cmd",
+      "Install": "02-安装GF7.cmd",
+      "Restore": "03-回退至hall15.cmd"
+    },
+    "arguments": [
+      "<StarNestRoot>",
+      "--no-pause"
+    ],
+    "actions": [
+      "Check",
+      "Install",
+      "Restore"
+    ],
+    "automaticUpgradeFrom": [
+      "hall15"
+    ],
+    "alreadyCurrent": "GF7",
+    "targetManifestSha256": "EBAFF180B5AA6316E4FC8BC6B038713882E26CFBD530EAE5BB19AB31BB7EDD8F",
+    "fileCountInManifest": 85,
+    "changedFiles": [
+      {
+        "path": "launcher/StarNest.Core.dll",
+        "fromSha256": "E09BC712D5C6CC5AEF58976EDFF4574FE0152E5E109452EEA330A4729AAE992B",
+        "toSha256": "12A07755CD922A6F51A0033BBCB2156A8CC383D961199B88F7DCBAA361618345"
+      },
+      {
+        "path": "launcher/StarNest.Launcher.dll",
+        "fromSha256": "26F771534630A4CB07A24C79FD4A11070ACC70B8E8A0AFA74473A23644E1849C",
+        "toSha256": "69EDC2330026605176D273DC86175DB0632619DF248470B4BAF40D90244E5BC4"
+      },
+      {
+        "path": "launcher/StarNest.M7.Intents.dll",
+        "fromSha256": "0B82817C736B5E81A69E718C7D66BE191B513C8CE5869DC295C20C82C537F827",
+        "toSha256": "204C4CC18B948D2B4512874A9101FA0255B20724A9B09FB1E36BB9B3FA2D677F"
+      },
+      {
+        "path": "server/March7thHoney.Command.dll",
+        "fromSha256": "E745645A598A8C60EBD73FC5A4DF7F431EEBAA0C75E8BA925309A3FB34B8AB69",
+        "toSha256": "6F319D560B78566C01D6CEBB433B7080ECBA51B844A101E230DBE4A94A6C7387"
+      },
+      {
+        "path": "server/March7thHoney.Common.dll",
+        "fromSha256": "8832FBCF6FF964C766033015D997F4A8A290F1AC8483B9591D5D1959787DF016",
+        "toSha256": "467893DB3A1EC6832C60E1846FA0ED02BDEE7BA206C770D12CDDF163DE50E1B1"
+      },
+      {
+        "path": "server/March7thHoney.GameServer.dll",
+        "fromSha256": "C70E040C4841B9C525079FF22711BFD4EE47EE27A9FFEEB492E2E8327D3ECF22",
+        "toSha256": "AA52C1A21FC5A09E5D1DB6E0EE9F3495F2467D7616EDB822359B1B85414C1EDD"
+      },
+      {
+        "path": "server/March7thHoney.KcpSharp.dll",
+        "fromSha256": "1BA0844C0D39AB9EAEDBEC9253D994800FE3086E927220902ECD223651188524",
+        "toSha256": "74403B1EE4E89747ADB93837EE38600BBFF7E46F2CF92EEF8536D9F6BB46D06C"
+      },
+      {
+        "path": "server/March7thHoney.Proto.dll",
+        "fromSha256": "64CDE1F05B4368498270D8380B2AD8C97B3E328530FA6D81C5E3214D75A749A2",
+        "toSha256": "DDB0F19EE36BAF534DB5D132CB522C92C4247F7D172BF2B0C45B84A4FB6584C7"
+      },
+      {
+        "path": "server/StarNest.M7.Intents.dll",
+        "fromSha256": "573E070C822C04A62E19FD09A9B987EA177ED57E1D2675F34B13ADF112DDA8BB",
+        "toSha256": "204C4CC18B948D2B4512874A9101FA0255B20724A9B09FB1E36BB9B3FA2D677F"
+      },
+      {
+        "path": "server/WebServer.dll",
+        "fromSha256": "B8F625CB633C5B11DCE9D515950CF26016EBD52B433F633A4A09254763A8A445",
+        "toSha256": "C1B2623191136D5C16DD972E5CCAA32496BB371C509CBD0FA38167CF374E7BD7"
+      },
+      {
+        "path": "server/defaults/Languages/CHS.json",
+        "fromSha256": "61A37E898DB2CE2C1B81B0B2D0FC7C38723EB9994289D1F1BEB1D5F1C305F37B",
+        "toSha256": "6B03A675E93E6570126DC23E2660311A243F2C2C4F1C9355D632B27B8128463C"
+      },
+      {
+        "path": "server/defaults/Languages/CHT.json",
+        "fromSha256": "6E462BB87EDD4C960C19E3777CB4E7A6D0B84EDE75FE560B4C1E854B95F75788",
+        "toSha256": "6448D4CE7FBBBFFA1B2DA946C4C6A8CDF09CB871C1B14C2F26A3C3566702BE59"
+      },
+      {
+        "path": "server/defaults/Languages/EN.json",
+        "fromSha256": "7CD1E30D4680E2AB2344B73F435AD27C33807E02AB85813F47AC244ADF988B8E",
+        "toSha256": "7030C049B0E4600BF18CD9ECC8487AEAC036F9B10B08E27B8CB4704A9D4E9D76"
+      }
+    ],
+    "optionalWardrobe": {
+      "file": "StarNest.QuickSwitch.dll",
+      "fromSha256": "B491FD1EB6D521E2B40420D7CAEAFA6FF735C41C96706D5747FF244796808F78",
+      "toSha256": "25D64AAB78140E2A54C04E098D640140A653767C2D9537FABD420F9CE3343F0D",
+      "requiresMatchingNativeSibling": true
+    },
+    "profileLanguages": {
+      "updateOnlyMatchingDefaults": [
+        "CHS.json",
+        "CHT.json",
+        "EN.json"
+      ],
+      "preserveCustom": true
+    },
+    "programBackups": [
+      "StarNest-Backup-4851-W3/EBAFF180B5AA6316E4FC8BC6B038713882E26CFBD530EAE5BB19AB31BB7EDD8F"
+    ]
+  },
+  "rollback": [
+    {
+      "fromVersion": "GF7",
+      "toVersion": "hall15",
+      "command": "StarNest-4851-W3-GF7/03-回退至hall15.cmd",
+      "requiresBackup": true
+    }
+  ],
+  "safety": {
+    "requiresSaveSnapshot": true,
+    "requiresStoppedGameAndServices": true,
+    "stopIfMismatch": true,
+    "allowForcedOverwrite": false,
+    "restoreAffectsSaves": false,
+    "uploadPlayerFiles": false
+  },
+  "verification": {
+    "clientVerified": false,
+    "serverSimulationPassed": true,
+    "regressionSuites": 12,
+    "gridFightChecks": 1020,
+    "launcherChecks": 366,
+    "overlayChecks": 24,
+    "simulatedNativeFrames": 21,
+    "knownLimitations": [
+      "Custom difficulty above 300 scales enemy HP locally",
+      "Journey reentry still requires game relogin"
+    ],
+    "pendingClientChecks": [
+      "Firefly two-star choice UI",
+      "Trailblazer merge and shop refresh",
+      "In-game battle scaling"
+    ]
+  },
+  "source": {
+    "asset": "StarNest-0.11.0-beta4851-W3-GF7-source-patch.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-gf7/StarNest-0.11.0-beta4851-W3-GF7-source-patch.zip",
+    "size": 152735,
+    "sha256": "25D6DEEA16C6EF271B125597A2F82631330CB25D2292360CA5EC508E0B143A4D",
+    "base": "v0.11.0-beta4851-w3-hall15",
+    "baseUrl": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4851-w3-hall15/StarNest-0.11.0-beta4851-W3-hall15-source-patch.zip",
+    "baseSha256": "794A09DA341F60F333312BAF00FC66E60F6DD98E5C4ED960DE819E5E485A5273"
+  }
+}
