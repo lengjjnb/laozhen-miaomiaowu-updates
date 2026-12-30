@@ -11,9 +11,15 @@
 
 **请解压到全新目录，保留 4.8.51 原档。** 下载前请先看[安装条件](docs/StarNest-4852-H1.md)。客户端、匹配的 `Resource.bin` 和本地登录材料需自备。两版共用端口，请先保存并停服。
 
-可复制给能操作本机的 AI
+### 让 AI 帮你安装
 
-> 请按 [H1 安装指南](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4852-h1/docs/StarNest-4852-H1.md) 和[清单](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4852-h1/docs/StarNest-4852-H1.json) 检查星巢 4.8.52。程序 ZIP 的 SHA-256 为 `45FE08946DF0D98EED9773EA5B0A4599B9E0A7987B6F8814104422D8FAD8AC78`。确认服务已保存停止、程序已退出、原档有备份，核对配套资源后解压到全新本机目录。先执行预检，仅返回 3 时新建档案。缺少配套文件就列明缺项，保留全部原档和配置，不修改游戏，不上传玩家文件。安装后报告检查结果和回退步骤。
+**[下载发给 AI 的 TXT](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/main/docs/StarNest-4852-H1-AI.txt)** · [在线查看](docs/StarNest-4852-H1-AI.txt)
+
+如果浏览器直接显示文字，按 Ctrl+S 保存为 TXT。把文件发给**能操作你电脑的 AI**，再复制这句话给它。
+
+> 请按附件在这台电脑安装星巢 4.8.52 H1，保留原版和存档，给我建独立桌面入口。缺文件就告诉我名称和放置位置，不要让我上传密钥。装完告诉我点哪里，以及哪些步骤还没验证。
+
+只发教程就够了。游戏目录和配套文件的位置可以告诉 AI，账号、密码、密钥和存档留在本机。
 
 ## 星巢 4.8.51 · W3 GF7 货币战争 2.2 测试版
 
