@@ -1,0 +1,78 @@
+{
+  "product": "StarNest",
+  "tag": "v0.11.0-beta4852-h2",
+  "channel": "prerelease",
+  "platform": "win-x64",
+  "release": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4852-h2",
+  "guide": "https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/v0.11.0-beta4852-h2/docs/StarNest-4852-H2.md",
+  "checksums": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/SHA256SUMS.txt",
+  "mode": "Candidate",
+  "client": "OSBETAWin4.8.52",
+  "launcherVersion": "0.11.0",
+  "serverVersion": "0.11.0-beta4852-lab",
+  "install": {
+    "type": "standalone",
+    "requiresNewDirectory": true,
+    "requiresBaseRelease": false,
+    "autoUpdate": false,
+    "requirements": [
+      "Microsoft.WindowsDesktop.App 10 x64",
+      "Microsoft.AspNetCore.App 10 x64",
+      "OSBETAWin4.8.52",
+      "local login configuration"
+    ],
+    "entry": "开始星巢测试.cmd",
+    "check": "pwsh -File .\\start-beta4852.ps1 -CheckOnly",
+    "checkExitCodes": {
+      "0": "local preflight passed",
+      "2": "prerequisites missing",
+      "3": "ready to create a new profile"
+    },
+    "data": "TestData-Beta4852",
+    "settings": "Settings-Beta4852",
+    "ports": {
+      "tcp": 21011,
+      "udp": 23312
+    }
+  },
+  "resource": {
+    "name": "Resource.bin",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/Resource.bin",
+    "size": 9500847,
+    "sha256": "607458CDA26B92091CA29E19C20886DAB3EC66608EA75E19FD7C38C7525B524E",
+    "path": "Resource.bin",
+    "included": true,
+    "alsoCompatibleWith": [
+      "v0.11.0-beta4852-h1"
+    ]
+  },
+  "manifest": {
+    "path": "releases/0.11.0/manifest.json",
+    "sha256": "99494E8900D4291E3BC594EF25EF8D7172B19F0DDA1585E1339E7FA8D8A09F94",
+    "files": 86
+  },
+  "program": {
+    "name": "StarNest-4852-H2.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2.zip",
+    "size": 26064715,
+    "sha256": "1243253397A4962ED13EE4463B0A4AE9D7F3B122ECDFB022C188D71F9A165825"
+  },
+  "source": {
+    "name": "StarNest-4852-H2-source.zip",
+    "url": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2-source.zip",
+    "size": 3706497,
+    "sha256": "DA951C4E9540075D5E90431252485952D34CEFF0D38E4BF1B44DE5D7B8D8C30A"
+  },
+  "license": "AGPL-3.0",
+  "validation": {
+    "publicPackage": "86 files verified, temporary profile start/save/stop/restore, local registration, workshop, H1 cache repair and H2 first-run preflight",
+    "firstRun": "H1 cache fix 2 to 3. H2 bundled cache 3. After profile creation both require local login configuration (2).",
+    "localClient": "5813 nodes 1 and 2 entered combat, node 3 received corrected position",
+    "pendingLive": [
+      "node 3 combat",
+      "full settlement"
+    ]
+  },
+  "aiGuide": "https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2-AI.txt",
+  "licenseScope": "AGPL-3.0 covers the program, not game data or the resource cache."
+}

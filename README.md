@@ -3,23 +3,27 @@
 > **不需要 GitHub 账号**：这里是公开下载页，直接点下面的链接即可。  
 > 源码在私有仓（AGPL-3.0；对应源码随每个 Release 的 `*-source.zip` 附件提供）。
 
-## 星巢 4.8.52 · H1 独立测试版
+## 星巢 4.8.52 · H2 独立测试版
 
-**[下载 H1 程序包（16.34 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h1/StarNest-4852-H1.zip)** · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4852-h1) · [安装与回退](docs/StarNest-4852-H1.md) · [版本清单](docs/StarNest-4852-H1.json) · [校验值](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h1/SHA256SUMS.txt) · [对应源码](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h1/StarNest-4852-H1-source.zip)
+**[下载 H2 程序包，已含缓存（24.86 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2.zip)** · **[下载给 AI 的安装教程 TXT](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2-AI.txt)**
 
-修复「太平新岁·其十二」首节点没有敌人、普攻无法进战的问题。也修正了奇旅进度重置、流萤选形态期间商店扣钱和网页工坊编辑丢失。
+**H1 预检返回 2，只有资源缓存未通过？** [单独下载 Resource.bin](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/Resource.bin)，核对后放在 `开始星巢测试.cmd` 旁边，再运行预检。已有独立档时也要核对档内副本。仅补缓存保留 H1 程序，节点二、三的修复需安装 H2。
 
-**请解压到全新目录，保留 4.8.51 原档。** 下载前请先看[安装条件](docs/StarNest-4852-H1.md)。客户端、匹配的 `Resource.bin` 和本地登录材料需自备。两版共用端口，请先保存并停服。
+缓存为 9,500,847 字节，SHA-256 为 `607458CDA26B92091CA29E19C20886DAB3EC66608EA75E19FD7C38C7525B524E`。
+
+**全新安装**请用 Windows x64 和全新目录。保留旧版与原档，先保存并停服。需自备 OSBETAWin4.8.52 客户端及配套的本机登录配置。预检返回 3 才建档。建档后若缓存显示 OK、提示缺登录材料，请保留新档并按指南核对配置，不必重下缓存。请勿上传账号、密钥或存档。
+
+[安装与回退](docs/StarNest-4852-H2.md) · [发布说明](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4852-h2) · [版本清单](docs/StarNest-4852-H2.json) · [SHA-256 校验](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/SHA256SUMS.txt) · [对应源码](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2-source.zip) · [历史 H1](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/tag/v0.11.0-beta4852-h1)
+
+修复混沌回忆「太平新岁·其十二」切换到节点二、三时敌人坐标错误的问题。本机实战确认前两节点可进战，节点三已收到修正坐标，实机进战和全程结算待确认。保留 H1 的奇旅进度、流萤选形态期间商店扣费和网页工坊编辑修复。
 
 ### 让 AI 帮你安装
 
-**[下载发给 AI 的 TXT](https://raw.githubusercontent.com/lengjjnb/laozhen-miaomiaowu-updates/main/docs/StarNest-4852-H1-AI.txt)** · [在线查看](docs/StarNest-4852-H1-AI.txt)
+将上方 TXT 发给能操作本机的 AI，按需复制一句。也可以[在线查看教程](docs/StarNest-4852-H2-AI.txt)。
 
-如果浏览器直接显示文字，按 Ctrl+S 保存为 TXT。把文件发给**能操作你电脑的 AI**，再复制这句话给它。
+> 请按附件安装星巢 4.8.52 H2，保留原版和原档，建独立桌面入口。完成后告诉我点哪里。缺文件就告诉我名称和放置位置，不要索要账号、密码或密钥。
 
-> 请按附件在这台电脑安装星巢 4.8.52 H1，保留原版和存档，给我建独立桌面入口。缺文件就告诉我名称和放置位置，不要让我上传密钥。装完告诉我点哪里，以及哪些步骤还没验证。
-
-只发教程就够了。游戏目录和配套文件的位置可以告诉 AI，账号、密码、密钥和存档留在本机。
+> 请按附件只修复现有 H1 的 Resource.bin 缺失，再跑预检。保留原档，不换程序。告诉我最新检查结果。
 
 ## 星巢 4.8.51 · W3 GF7 货币战争 2.2 测试版
 

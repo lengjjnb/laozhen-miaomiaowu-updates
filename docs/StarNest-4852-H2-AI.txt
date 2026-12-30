@@ -1,0 +1,88 @@
+星巢 4.8.52 H2  |  Windows x64  |  给本机 AI 的安装教程
+
+给玩家
+
+把这个 TXT 发给能操作你电脑的 AI，选一句话发给它就行。
+
+新装 H2
+「请按附件安装星巢 4.8.52 H2，保留原版和原档，建独立桌面入口。完成后告诉我点哪里。缺文件就告诉我名称和放置位置，不要索要账号、密码或密钥。」
+
+H1 只差资源缓存
+「请按附件只修复现有 H1 的 Resource.bin 缺失，再跑预检。保留原档，不换程序。告诉我最新检查结果。」
+
+有多个游戏目录时，可补充游戏目录位置。个人配置、存档和账号留在自己电脑上。H2 包中已含缓存，没有游戏本体、个人登录配置或任何人的进度。仅补缓存不会把 H1 的程序升级到 H2。
+
+给执行安装的 AI
+
+按玩家选择的范围操作。若无法访问这台电脑，提供操作步骤并注明未执行。先检查现状，遇到缺项继续完成其他独立步骤。不要在聊天或日志里输出密钥或密码。
+
+一、确认环境
+
+用当前玩家的 Windows x64 账户。用 dotnet --list-runtimes 核对 x64 的 Microsoft.WindowsDesktop.App 10.x 和 Microsoft.AspNetCore.App 10.x。缺少时使用微软官方 .NET 10 桌面运行时及 ASP.NET Core 运行时。无需开发 SDK。
+
+以含「开始星巢测试.cmd」的目录为安装根目录。根据玩家提供的路径和现有桌面快捷方式识别不同版本。有多份同版安装时先确认目标。先退出游戏，旧服务有人在线时先等玩家退出。通过「保存并停服」确认已停止并产生备份，再关闭原启动器。确认 TCP 21011、UDP 23312 空闲。不要强杀进程、改防火墙或关闭系统保护。
+
+二、选择操作
+
+H2 完整程序包（含缓存）
+https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2.zip
+26,064,715 字节，SHA-256
+1243253397A4962ED13EE4463B0A4AE9D7F3B122ECDFB022C188D71F9A165825
+
+H2 版本清单
+https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2.json
+解压后 releases\0.11.0\manifest.json 的 SHA-256
+99494E8900D4291E3BC594EF25EF8D7172B19F0DDA1585E1339E7FA8D8A09F94
+
+H1 和 H2 通用 Resource.bin 补下载
+https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/Resource.bin
+9,500,847 字节，SHA-256
+607458CDA26B92091CA29E19C20886DAB3EC66608EA75E19FD7C38C7525B524E
+
+用 Get-FileHash -LiteralPath $file -Algorithm SHA256 校验，$file 代表实际文件路径。哈希不符时不要安装或执行。
+
+• 新装 H2 只下载上方程序 ZIP，完整解压到全新可写的本机非链接、非同步目录。默认可选 %LOCALAPPDATA%\StarNest-4852-H2。不要用 source.zip、GitHub 自动生成的源码包、latest 或旧版增量补丁。保留 4.8.51、H1 和它们的入口与存档。不要运行迁移脚本。已有完整 H2 可继续使用该目录。检查 manifest.json 及清单中 86 个文件的路径、大小和 SHA-256，拒绝越界路径或额外可执行文件。检查根目录 Resource.bin，不必重复下载。
+
+• 仅修复 H1 时先核对公开 H1 的 releases\0.11.0\manifest.json，SHA-256 应为
+208358C362700B28439EAFC084033F9231BFA7A8627136686ED093C7075C9472
+核对清单内 86 个文件，保持程序和入口不变。只下载上方 Resource.bin，校验后复制到安装根目录，与「开始星巢测试.cmd」同级，不要放入游戏或 releases 目录。仅当 TestData-Beta4852\profiles\practice\Config 已由星巢建好时，再检查其中的 Resource.bin，缺失时补独立副本。相同文件保留，不同文件先备份并确认版本和替换范围。复制后复核。不要使用链接或 4.8.51 文件。
+
+三、预检与建档
+
+检查根目录 client-path.txt。新装时用 UTF-8 写一行游戏目录绝对路径，直接包含 StarRail.exe，不带引号、程序名或参数。客户端必须为 OSBETAWin4.8.52。已有不同设置先确认。不要提前创建 TestData-Beta4852 或 Settings-Beta4852。
+
+在安装根目录打开 PowerShell，先执行以下命令。
+
+$tools = (Resolve-Path -LiteralPath '.\releases\0.11.0\launcher\StarNest.Tools.exe').Path
+& $tools beta-check
+$code = $LASTEXITCODE
+
+结合每一行 OK、WAIT、FAIL 和本次退出码决定下一步。仅补缓存的任务到这里报告结果，不另建档。
+
+3  可以创建独立练习档。新装时仅在这一分支运行一次以下命令。
+   & $tools beta-prepare
+   $code = $LASTEXITCODE
+
+2  仍有缺项。若资源缓存已显示 OK，且提示「请为独立测试档配置配套的登录材料」，表示缓存已通过，保留刚建立的目录，不重新下载缓存或反复建档。若提示其他项目，根据输出逐条核对。
+0  本机预检通过，不再建档。实际登录和进图仍需玩家验证。
+其他退出码  保留目录并记录脱敏后的具体报错，停止写入。
+
+建档后，在 TestData-Beta4852\profiles\practice\Config 下核对本机配套文件。
+  Security\LoginRsaPrivateKey.pem
+  Security\LoginRsaPublicKey.pem
+  ClientSecretKey.ec2b
+  Hotfix.json
+
+前两项是预检所需的登录配置，后两项按实际服务配置核对。仅在玩家明确指定并授权的本机目录之间补齐配套缺项，不覆盖已有配置，不扫描全盘密钥，不复制整份 Config 或数据库。补齐后重新运行 beta-check。缺少授权文件时说明缺项，保留安装现场。
+
+四、桌面与验收
+
+• 新装时在当前用户实际桌面建立「星巢 4.8.52 H2.lnk」，目标为根目录下 releases\0.11.0\launcher\StarNest.Launcher.exe，起始位置为该 exe 所在目录，参数留空。回读核对目标。若同名入口指向其他目录，保留旧入口并另取名称。预检待补项时明确告知尚未就绪。
+• 预检通过后打开星巢。首次安装在「设置 → 一键启动与游戏入口 → 选择程序」选玩家平时用的 Cyrene 或其他启动器，先关闭自动开游戏并保存。保留已有偏好。
+• 点「启动个人服」，等待就绪。需要测试账号时，玩家在本机打开 http://127.0.0.1:21011/login-platform/register.html 自行注册，使用独立密码。玩家点「打开游戏启动器」自行登录。没有看到实际进图就写「进图未验证」。
+• 仅验收时确认无人在线后「保存并停服」，检查新备份。玩家还在游戏时保留服务。需要回退时先正常退出新版本并保存停服，使用匹配旧客户端的原入口。进度不会自动同步。
+
+最后报告安装位置、桌面入口、缓存与程序校验、最近预检退出码、是否新建档案、服务状态、实际验证范围、待补文件和玩家下一步要点哪里。
+
+安装说明
+https://github.com/lengjjnb/laozhen-miaomiaowu-updates/blob/v0.11.0-beta4852-h2/docs/StarNest-4852-H2.md
