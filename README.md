@@ -7,6 +7,16 @@
 
 **[下载 H2 程序包，已含缓存（24.86 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2.zip)** · **[下载给 AI 的安装教程 TXT](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4852-H2-AI.txt)**
 
+### 4.8.52 登录后卡加载或缺少中文文本表
+
+**[下载客户端 DesignData 补包（119.20 MiB）](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4.8.52-DesignData-17786875.zip)** · [给 AI 的修复教程](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4.8.52-DesignData-17786875-AI.txt) · [逐文件校验清单](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4.8.52-DesignData-17786875-SHA256.txt)
+
+适用于 OSBETAWin4.8.52 客户端，设计数据版本 `17786875`。正常进图可跳过。先退出游戏和游戏启动器，按教程备份，再将 18 个文件装到 `StarRail_Data/StreamingAssets/DesignData/Windows`。如有旧版 `Persistent/DesignData`，备份后单独移出，保留其他缓存和存档。不要混用 4.8.51 的 `f690` 索引。压缩包已解压校验，实际进图请在本机确认。
+
+补包 SHA-256 为 `D2A5DF67585444E3EC4CD316AAD3286B467F045ABA6842DBD9A83B6045BFDCE5`。
+
+### 服务端预检与安装
+
 **H1 预检返回 2，只有资源缓存未通过？** [单独下载 Resource.bin](https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/Resource.bin)，核对后放在 `开始星巢测试.cmd` 旁边，再运行预检。已有独立档时也要核对档内副本。仅补缓存保留 H1 程序，节点二、三的修复需安装 H2。
 
 缓存为 9,500,847 字节，SHA-256 为 `607458CDA26B92091CA29E19C20886DAB3EC66608EA75E19FD7C38C7525B524E`。

@@ -1,0 +1,52 @@
+﻿星巢 4.8.52 H2  |  Windows x64 客户端 DesignData 修复  |  17786875
+
+给玩家
+
+把这个 TXT 发给能操作你电脑的 AI，然后告诉它
+「请先检查我实际启动的 4.8.52 游戏目录，按教程备份并修复 DesignData。保留原启动方式、账号、服务端、存档和其他资源。完成后告诉我备份位置和验证结果，我会自己登录测试。」
+
+客户端已经能正常进图的玩家可以跳过。如果启动器预检只报 Resource.bin 缺失，请用 H2 发布页的 Resource.bin。
+游戏已通过登录验证，随后卡在加载，日志提到 Textmap_cn 缺失、Invalid typeIndex 或表解析异常时，可以按下文核对。单条报错不足以确定原因。
+
+下载与校验
+
+客户端 DesignData 补包
+https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4.8.52-DesignData-17786875.zip
+
+适用版本为 OSBETAWin4.8.52，设计数据版本 17786875，索引 b71e88c1b84171ed0ab6d90b221e8bee。
+ZIP 大小为 124,985,694 字节，SHA-256 为
+D2A5DF67585444E3EC4CD316AAD3286B467F045ABA6842DBD9A83B6045BFDCE5
+
+逐文件 SHA-256 清单
+https://github.com/lengjjnb/laozhen-miaomiaowu-updates/releases/download/v0.11.0-beta4852-h2/StarNest-4.8.52-DesignData-17786875-SHA256.txt
+
+给本机 AI 的操作步骤
+
+1. 确认实际游戏目录
+从用户当前启动器配置定位 StarRail.exe 所在目录。存在多个副本且无法判断时先询问。确认 StarRail_Data\StreamingAssets\BinaryVersion.bytes 包含 OSBETAWin4.8.52。完整包和 hdiff 升级包都要看最终文件。若本体仍是 4.8.51 或已升级至更高版本，停止本次修复。
+同版原始 GameAssembly.dll 为 662391600 字节，MD5 为 64cdaa786abae2ce0a540338a9fd0652。
+StarRail_Data\il2cpp_data\Metadata\global-metadata.dat 为 114874756 字节，MD5 为 175aebba5ff572aaac22cb7fb37819a4。
+StarRail_Data\StreamingAssets\NativeData\Windows\NativeDataV_caa8c60397a778607827ce30906e510e.bytes 为 254 字节，MD5 为 caa8c60397a778607827ce30906e510e。
+若核心文件或上述 NativeData 缺失、版本对不上，先报告具体差异。本补包只含 DesignData，无法补齐本体或其他资源。
+
+2. 验证补包
+在游戏目录外的空目录下载并校验 ZIP。仅接受上方 SHA-256 完全一致的文件。检查压缩包内恰好 18 个文件，全部位于 StarRail_Data\StreamingAssets\DesignData\Windows 下。拒绝绝对路径、目录穿越、链接和重复路径。在空目录解压，按清单逐一核对 18 个文件。清单首行是 ZIP，其余路径以游戏根目录为基准。
+这 18 个文件包括 2 个入口文件、1 个 DesignV 索引和 15 个数据包，包含 cn、en、jp、kr。没有可执行文件，不需另找或拼入旧版 f690 索引，也不用下载 4.8.51 修复包。
+
+3. 停止占用并备份
+请玩家正常退出游戏和游戏启动器，确认进程已退出。不要强行结束进程。只处理下列两个位置，遇到目录链接先停下核实。
+A  StarRail_Data\StreamingAssets\DesignData\Windows
+B  StarRail_Data\Persistent\DesignData
+检查 A 的 18 个文件和 B 的活动索引。若 A 已匹配且 B 不存在或也匹配，跳过写入。若发现更高版本的活动索引，停止并核实版本。
+在游戏目录外新建带时间的备份目录。对将要变更的目录完整备份并核对相对路径、文件数及 SHA-256，记录原本不存在的目录。已有备份不得覆盖。保留旧文件直至玩家确认进图。
+
+4. 安装
+若 A 存在差异，将已备份的旧 Windows 目录移出游戏目录，把解压的 Windows 目录原样放到 A，保留四个语言子目录。核对 M_DesignV.bytes 应直接位于 A 下，避免套两层 StarRail_Data 或 Windows。
+若 B 存在旧版索引、混用数据或损坏的缓存，把已备份的 B 整个移到游戏目录外。由客户端按需重建缓存，B 原本不存在就不必创建。不要把 ZIP 复制到 B，不要删除整个 Persistent。不要动 RawRes、NativeData、音频、MOD、登录配置、服务端的 Resource.bin 或数据库。
+安装后对游戏中 A 的 18 个文件逐项复核 SHA-256。若失败，立即按第 5 步恢复。核对通过后报告玩家备份位置和结果，请玩家使用原入口自行登录并确认能否进入地图。不要索要账号、密码或密钥。
+
+5. 回退和排查
+如需回退，先退出游戏和游戏启动器，把本次替换或自动新建的目录单独移出，按备份记录恢复变更前的目录，核对文件摘要。未改动的目录保持原样。
+如仍卡住，记录操作时间、客户端版本、实际启动目录、18 项校验结果，以及 Player.log 同一时段的首条相关异常。先脱敏，再提供必要片段。不要发送完整日志或任何个人资料。
+
+验证范围为补包解压、逐文件校验、150005 条索引范围检查与中文文本表定位。异机登录、进图需要玩家实测。相关游戏数据权利归原权利人。
